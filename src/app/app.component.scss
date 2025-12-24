@@ -1,0 +1,15 @@
+.list-group-item {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+  background-color: #e4099b;   
+  color: white;
+  transform: scale(1.02);
+}
+
+.list-group-item button:hover {
+  background-color: #198754;  
+  color: white;
+}

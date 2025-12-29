@@ -1,127 +1,1113 @@
- <table class="table table-bordered  mb-4">
-      <div class="container ">
-          <h1 class="bg-warning text-white text-center p-3 ">Task complited</h1>
-        <h1 class="bg-info text-white text-center p-3 ">list of backend Tech</h1>
-             <div class="row">
-          <div class="col-12">
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
             <ul class="list-group text-center">
-              <li *ngFor="let b of backendSkills" class="list-group-item ">{{b}}</li>
+                <li class="list-group-item" *ngFor="let a of langs">
+                    I want to master {{a}}
+                </li>
             </ul>
-          </div>
         </div>
-      </div>
-      <br>
-       <div class="container mt-4">
-  <div class="row">
-
-    <div class="col-md-6">
-      <h4 class="bg-info text-white text-center p-2">
-        List of Languages
-      </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let g of skills"
-        >
-          {{ g }}
-        </li>
-      </ul>
     </div>
-
-    <div class="col-md-6">
-      <h4 class="bg-info text-white text-center p-2">   List of Frontend Tech</h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let a of frontendTech"
-        > {{ a }}
-        </li>
-      </ul>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let b of items">
+                    {{b}}
+                </li>
+            </ul>
+        </div>
     </div>
-    <hr>
-    <br>
-
-     <div class="col-md-12">
-      <h4 class="bg-warning text-white text-center p-2">   List of databases </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let c of databases"
-        > {{ c }}
-        </li>
-      </ul>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let c of hobbies">
+                    {{c}}
+                </li>
+            </ul>
+        </div>
     </div>
-
-    <div class="col-md-6">
-      <h4 class="bg-info text-white text-center p-2">   List of tools </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let d of tools"
-        > {{ d }}
-        </li>
-      </ul>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let d of languages">
+                    <strong> {{d}}</strong>
+                </li>
+             </ul>
+        </div>
     </div>
-
-
-     <div class="col-md-6">
-      <h4 class="bg-info text-white text-center p-2">   List of softSkills </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let e of softSkills"
-        > {{ e }}
-        </li>
-      </ul>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let e of fruits">
+                    <strong> {{e}}</strong>
+                </li>
+            </ul>
+        </div>
     </div>
-
-     <div class="col-md-4">
-      <h4 class="bg-info text-white text-center p-2">   List of mobileBrands </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let i of mobileBrands"
-        > {{ i }}
-        </li>
-      </ul>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let e of fruits" let e="index">
+                    {{e+1}}
+                    <strong>I love {{e}}</strong>
+                </li>
+            </ul>
+        </div>
     </div>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let f of tasks">
 
-
-     <div class="col-md-4">
-      <h4 class="bg-info text-white text-center p-2">   List of operatingSystems </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let j of operatingSystems"
-        > {{ j }}
-        </li>
-      </ul>
+                    <strong>I love {{f}}</strong>
+                </li>
+            </ul>
+        </div>
     </div>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let g of movies" let i="index">
 
-    <div class="col-md-4">
-      <h4 class="bg-info text-white text-center p-2">   List of programmingLanguages </h4>
-
-      <ul class="list-group text-center">
-        <li
-          class="list-group-item"
-          *ngFor="let j of programmingLanguages"
-        > {{ j }}
-        </li>
-      </ul>
+                    {{g.title}}
+                    <strong>{{g.rating}}</strong>
+                </li>
+            </ul>
+        </div>
     </div>
+</div>
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group text-center">
+                <li class="list-group-item" *ngFor="let h of employees" let i="index">
 
-
- 
-  </div>
+                    {{h.name}}
+                    <strong>{{h.role}}</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
 </div>
 
 
-  
+<div class="container">
+    <div class="row">
+        <h3 class="text text-center text-white">Lists</h3>
+        <div class="col-md-12">
+            <ul class="list-group">
+                <li class="list-group-item text-white" *ngFor="let color of colors" [style.backgroundColor]="color">
+                    {{ color }}
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
 
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let emp of employees2; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.dept }}</td>
+        <td>{{ emp.email }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>price</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let k of products; let i = index">
+        <td>{{ i + 1 }}</td>
+        
+        <td>{{ k.title }}</td>
+        <td>{{ k.price }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>author</th>
+        <th>genre</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let sm of books; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+        <td>{{ sm.title }}</td>
+        <td>{{ sm.author }}</td>
+          <td>{{ sm.genre }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>month</th>
+        <th>amount</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let m of earnings; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ m.month }}</td>
+          <td>{{ m.amount }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>status</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let n of tasks2; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ n.title }}</td>
+          <td>{{ n.status }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>name</th>
+        <th>duration</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let o of courses; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ o.name }}</td>
+          <td>{{ o.duration }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>name</th>
+        <th>phone</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of contacts; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ p.name }}</td>
+          <td>{{ p.phone }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>name</th>
+        <th>marks</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let q of marks; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ q.name }}</td>
+          <td>{{ q.marks }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let r of spaceMissions; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ r.title }}</td>
+          <td>{{ r.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of worldCuisines; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ s.title }}</td>
+          <td>{{ s.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of worldCuisines; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ s.title }}</td>
+          <td>{{ s.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let t of mountainRanges; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ t.title }}</td>
+          <td>{{ t.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let u of famousAuthors; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ u.title }}</td>
+          <td>{{ u.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let v of prehistoricAnimals; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ v.title }}</td>
+          <td>{{ v.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let fa of famousInventions; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ fa.title }}</td>
+          <td>{{ fa.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let x of movieGenres; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ x.title }}</td>
+          <td>{{ x.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let mus of musicalGenres; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ mus.title }}</td>
+          <td>{{ mus.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let tec of techInnovations; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ tec.title }}</td>
+          <td>{{ tec.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+      
+        <th>title</th>
+        <th>content</th>
+        
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let fam of famousRivers; let l = index">
+        <td>{{ l + 1 }}</td>
+        
+       
+        <td>{{ fam.title }}</td>
+          <td>{{ fam.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center">Ancient Structures</h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let an of ancientStructures; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ an.title }}</td>
+        <td>{{ an.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of boardGames; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.title }}</td>
+        <td>{{ b.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of musicalInstrumentsWorld; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.title }}</td>
+        <td>{{ b.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of festivalsWorld; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.title }}</td>
+        <td>{{ b.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of wondersOfNature; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.title }}</td>
+        <td>{{ b.content }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>Title</th>
+        <th>Content</th>
+        <th>diameterKm</th>
+        <th>hasRings</th>
+          <th>numberOfMoons</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of planets; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.planetName }}</td>
+        <td>{{ b.distanceFromSunKm }}</td>
+         <td>{{ b.diameterKm }}</td>
+          <td>{{ b.hasRings }}</td>
+           <td>{{ b.numberOfMoons }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>mountainName</th>
+        <th>Content</th>
+        <th>diameterKm</th>
+        <th>hasRings</th>
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of mountains; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.mountainName }}</td>
+        <td>{{ b.heightMeters }}</td>
+         <td>{{ b.firstAscentYear }}</td>
+          <td>{{ b.isVolcano }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>uniName</th>
+        <th>foundedYear</th>
+        <th>countryLocated</th>
+        <th>studentCount</th>
+        <th>worldRanking</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of universities; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.uniName }}</td>
+        <td>{{ b.foundedYear }}</td>
+         <td>{{ b.countryLocated }}</td>
+          <td>{{ b.studentCount }}</td>
+           <td>{{ b.worldRanking }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>species</th>
+        <th>averageWeightKg</th>
+        <th>habitatType</th>
+        <th>lifespanYears</th>
+        <th>endangeredStatus</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of animals; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.species }}</td>
+        <td>{{ b.averageWeightKg }}</td>
+         <td>{{ b.habitatType }}</td>
+          <td>{{ b.lifespanYears }}</td>
+           <td>{{ b.endangeredStatus }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>continentLabel</th>
+        <th>surfaceAreaMillionSqKm</th>
+        <th>countriesCount</th>
+        <th>populationBillion</th>
+        <th>largestCountry</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of continents; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.continentLabel }}</td>
+        <td>{{ b.surfaceAreaMillionSqKm }}</td>
+         <td>{{ b.countriesCount }}</td>
+          <td>{{ b.populationBillion }}</td>
+           <td>{{ b.largestCountry }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>dessertName</th>
+        <th>sugarContentGrams</th>
+        <th>servingTemp</th>
+        <th>mainIngredient</th>
+        <th>calorieCount</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of desserts; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.dessertName }}</td>
+        <td>{{ b.sugarContentGrams }}</td>
+         <td>{{ b.servingTemp }}</td>
+          <td>{{ b.mainIngredient }}</td>
+           <td>{{ b.calorieCount }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>oceanTitle</th>
+        <th>avgDepthMeters</th>
+        <th>surfaceAreaMillionSqKm</th>
+        <th>borderingContinents</th>
+        <th>salinityPpt</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of oceans; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.oceanTitle }}</td>
+        <td>{{ b.avgDepthMeters }}</td>
+         <td>{{ b.surfaceAreaMillionSqKm }}</td>
+          <td>{{ b.borderingContinents }}</td>
+           <td>{{ b.salinityPpt }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="container mt-4">
+  <h4 class="text-center"></h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>Sr No</th>
+        <th>gadgetLabel</th>
+        <th>featuresCount</th>
+        <th>batteryLifeHours</th>
+        <th>connectivityType</th>
+        <th>weightGrams</th>
+
+        
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let b of gadgets; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ b.gadgetLabel }}</td>
+        <td>{{ b.featuresCount }}</td>
+         <td>{{ b.batteryLifeHours }}</td>
+          <td>{{ b.connectivityType }}</td>
+           <td>{{ b.weightGrams }}</td>
+           
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container mt-4">
+  <h4 class="text-center">Landmarks</h4>
+  <table class="table table-bordered text-center">
+    <thead class="table-secondary">
+      <tr>
+        <th>#</th><th>Name</th><th>Height (m)</th><th>Visitors (M)</th><th>Country</th><th>Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let l of landmarks; let i=index">
+        <td>{{i+1}}</td>
+        <td>{{l.landmarkLabel}}</td>
+        <td>{{l.heightMeters}}</td>
+        <td>{{l.visitorCountYearMillion}}</td>
+        <td>{{l.countryLocation}}</td>
+        <td>{{l.constructionYear}}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container my-4">
+
+<h3 class="text-center">Vehicle Models</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Type</th><th>Speed</th><th>Fuel</th><th>Wheels</th><th>Country</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let v of vehiclesModels; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{v.vehicleType}}</td>
+      <td>{{v.maxSpeedKph}}</td>
+      <td>{{v.fuelCapacityLiters}}</td>
+      <td>{{v.wheelCount}}</td>
+      <td>{{v.manufacturerLocation}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Professions</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Salary</th><th>Study</th><th>Risk</th><th>Environment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of professions; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{p.professionName}}</td>
+      <td>{{p.avgSalaryUSD}}</td>
+      <td>{{p.yearsOfStudy}}</td>
+      <td>{{p.riskLevel}}</td>
+      <td>{{p.workEnvironment}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Beverages</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Caffeine</th><th>Size</th><th>Hot</th><th>Sugar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let b of beveragesMenu; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{b.beverageTitle}}</td>
+      <td>{{b.caffeineMg}}</td>
+      <td>{{b.servingSizeMl}}</td>
+      <td>{{b.servedHot}}</td>
+      <td>{{b.sugarContentG}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Flowers</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Petals</th><th>Fragrance</th><th>Season</th><th>Stem</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let f of flowers; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{f.flowerName}}</td>
+      <td>{{f.petalCount}}</td>
+      <td>{{f.fragranceLevel}}</td>
+      <td>{{f.bloomingSeason}}</td>
+      <td>{{f.stemLengthCm}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Hotels</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Stars</th><th>Rooms</th><th>Pool</th><th>City</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let h of hotels; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{h.hotelLabel}}</td>
+      <td>{{h.stars}}</td>
+      <td>{{h.totalRooms}}</td>
+      <td>{{h.poolAvailable}}</td>
+      <td>{{h.cityLoc}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Islands</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Area</th><th>Country</th><th>Inhabited</th><th>Climate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let i1 of islands; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{i1.islandLabel}}</td>
+      <td>{{i1.areaSqKm}}</td>
+      <td>{{i1.countryAdmin}}</td>
+      <td>{{i1.inhabited}}</td>
+      <td>{{i1.climateType}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Insects</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Wingspan</th><th>Legs</th><th>Lifespan</th><th>Can Fly</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ins of insects; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{ins.insectName}}</td>
+      <td>{{ins.wingspanCm}}</td>
+      <td>{{ins.legsCount}}</td>
+      <td>{{ins.lifespanDays}}</td>
+      <td>{{ins.canFly}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Festivals</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Month</th><th>Days</th><th>Country</th><th>Outdoor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let f of festivals; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{f.festivalName}}</td>
+      <td>{{f.monthObserved}}</td>
+      <td>{{f.durationDays}}</td>
+      <td>{{f.originCountry}}</td>
+      <td>{{f.outdoorEvent}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Rivers</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Length</th><th>Countries</th><th>Depth</th><th>Delta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let r of rivers; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{r.riverLabel}}</td>
+      <td>{{r.lengthKm}}</td>
+      <td>{{r.flowsThroughCountries}}</td>
+      <td>{{r.avgDepthM}}</td>
+      <td>{{r.deltaExists}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 class="text-center mt-5">Volcanoes</h3>
+<table class="table table-bordered text-center">
+  <thead class="table-secondary">
+    <tr>
+      <th>#</th><th>Name</th><th>Height</th><th>Last Eruption</th><th>Island</th><th>Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let v1 of volcanoes; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{v1.volcanoLabel}}</td>
+      <td>{{v1.heightMeters}}</td>
+      <td>{{v1.lastEruptionYear}}</td>
+      <td>{{v1.locationIsland}}</td>
+      <td>{{v1.volcanoType}}</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+<app-card></app-card>
+<app-product></app-product>

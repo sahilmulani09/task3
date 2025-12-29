@@ -1,0 +1,23 @@
+<div class="container">
+    <div class="row">
+        <div *ngFor="let p of products" class="col-md-4 mb-3">
+            <mat-card class="example-card">
+  <mat-card-title-group>
+    <mat-card-title >{{p.title}}</mat-card-title>
+    <mat-card-subtitle>{{p.category}}</mat-card-subtitle>
+    <img mat-card-lg-image src="{{p.thumbnail}}" >
+    {{p.rating}}
+  </mat-card-title-group>
+  <mat-card-content>
+    {{p.description}}
+  </mat-card-content>
+  <div class="d-flex justify-content-between">
+
+      <button mat-raised-button color="primary">BUY Cart</button>
+    <button mat-raised-button color="accent">ADD to Cart</button>
+
+  </div>
+</mat-card>
+        </div>
+    </div>
+</div>
